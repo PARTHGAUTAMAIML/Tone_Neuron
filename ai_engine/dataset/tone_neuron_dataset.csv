@@ -1,0 +1,6 @@
+original_msg,context,target_culture,rewritten_msg,change_reason
+Send me the report.,email_to_manager,USA,Could you please send me the report?,Added a polite request
+I need an update now.,email_to_professor,Germany,Could you provide an update when convenient?,Adjusted directness
+Please review this document.,slack_to_peer,USA,Could you take a look at this document?,Made request conversational
+The apartment has a problem.,rental_inquiry,Japan,I would like to ask about an issue with the apartment.,Used a more formal inquiry
+Thanks for your help.,email_to_manager,Germany,Thank you for your assistance.,Used a professional expression

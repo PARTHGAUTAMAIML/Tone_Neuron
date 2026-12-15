@@ -1,0 +1,6 @@
+polite_phrase_count,direct_phrase_count,has_question,has_gratitude,has_modal,word_count,direct_expression_count,indirect_expression_count,is_direct,formal_expression_count,informal_expression_count,is_formal,respect_expression_count,authority_context,has_respect_expression,target_culture
+0,1,0,0,0,4,1,0,1,0,0,0,0,1,0,USA
+0,0,0,0,0,5,1,0,1,0,0,0,0,1,0,Germany
+1,0,0,0,0,4,0,0,0,0,0,0,0,0,0,USA
+0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,Japan
+1,0,0,1,0,4,0,0,0,0,0,0,0,1,0,Germany
